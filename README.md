@@ -32,10 +32,7 @@ A simple and elegant To-Do List application built with **React.js** and **Tailwi
 
 ---
 
-## 📸 Preview
-(Add a screenshot of your app here once deployed)
 
----
 
 ## 🛠️ Tech Stack
 - **React.js** ⚛️

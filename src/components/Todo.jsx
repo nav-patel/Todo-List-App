@@ -56,7 +56,7 @@ const Todo = () => {
 
 
   return (
-    <div className="bg-white place-self-center w-11/12 max-w-md flex flex-col p-7 min-h-[550px] rounded-xl">
+    <div className="bg-white w-full sm:w-11/12 max-w-2xl flex flex-col p-5 min-h-screen sm:min-h-[550px] rounded-xl mx-auto">
 
 
       {/* ------------title------------- */}
