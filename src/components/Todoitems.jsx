@@ -10,7 +10,7 @@ import delete_png from '../assets/delete.png'
 
 const Todoitems = ({text, id , isComplete, deleteTodo, toggle}) => {
   return (
-    <div className='flex items-cemter my-3 gap-2'>
+    <div className='flex items-center my-3 gap-2'>
 
         <div onClick={() => {toggle(id)}} className='flex flex-1 items-center'>
             <img src={isComplete ? tick : not_tick} alt="tick-image" className='w-7'/>
